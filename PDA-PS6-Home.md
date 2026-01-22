@@ -1,4 +1,4 @@
-# PDA PS6 Support Repository
+# PDA PS6 Repository
 
 This repository provides additional support for AquaLink PDA PS6.
 
