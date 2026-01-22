@@ -8,4 +8,9 @@ This repository provides additional support for AquaLink PDA PS6.
 
 All other branches are outdated.
 
- 
+## Branch: pda-ps6-dev-v3.0.3 
+
+* Support for light selection with HomeKit
+* Support showing Acid Tank and pH Alarm in Web Manager tiles
+  * This assumes that you have https://github.com/locnho/chem-feeder-mqtt running.
+
