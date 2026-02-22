@@ -15,5 +15,5 @@ All other branches are outdated.
   * This assumes that you have https://github.com/locnho/chem-feeder-mqtt running.
 * For reliability, set "pda_force_home_onprogram=YES"
 
-You need to change MQTT password in file "web\hk\mqtt_sensor.js" to have pH/ORP and etc tiles to work.
+You need to change MQTT password in file "web\mqtt_sensor.js" to have pH/ORP and etc tiles to work.
 
